@@ -1,0 +1,57 @@
+.bg-dark-blue {
+    background-color: #0d47a1;
+}
+
+.text-dark-blue {
+    color: #0d47a1;
+}
+
+.bg-light-blue {
+    background-color: #e3f2fd;
+}
+
+.text-blue {
+    color: #007bff;
+}
+
+.btn-blue {
+    background-color: #007bff;
+    border-color: #007bff;
+}
+
+.btn-blue:hover {
+    background-color: #0062cc;
+    border-color: #005cbf;
+}
+
+.btn-light-blue {
+    background-color: #e3f2fd;
+    border-color: #e3f2fd;
+    color: #0d47a1;
+}
+
+.btn-light-blue:hover {
+    background-color: #bbdefb;
+    border-color: #bbdefb;
+}
+
+.hero {
+    background-color: #2196f3;
+    min-height: 60vh;
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23ffffff' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.border-white {
+    border-color: #ffffff !important;
+}
+
+.nav-link:hover {
+    color: #e3f2fd !important;
+}
+
+.shadow {
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
